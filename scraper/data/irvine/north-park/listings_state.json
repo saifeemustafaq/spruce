@@ -43,5 +43,20 @@
     "is_bmr": true,
     "is_income_limited": false,
     "is_deal": true
+  },
+  "1078247_3_263": {
+    "plan": "BMR (Moderate)",
+    "sqft": "664 sq. ft.",
+    "floor": "Floor 2",
+    "available": "Feb 02, 2027",
+    "price": "$2650/12mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "section": "The Redwoods Apartment Homes",
+    "unit_number": "290",
+    "bmr_type": "Moderate",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
   }
 }
