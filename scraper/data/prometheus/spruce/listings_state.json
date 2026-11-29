@@ -35,18 +35,6 @@
     "is_income_limited": false,
     "is_deal": false
   },
-  "K-101": {
-    "plan": "Plan 1B",
-    "sqft": "570 sq. ft.",
-    "floor": "Floor 1",
-    "available": "Sep 24, 2026",
-    "price": "$3564/13mo",
-    "bedrooms": "1",
-    "bathrooms": "1",
-    "is_bmr": false,
-    "is_income_limited": false,
-    "is_deal": false
-  },
   "L-305": {
     "plan": "Plan 1D",
     "sqft": "676 sq. ft.",
