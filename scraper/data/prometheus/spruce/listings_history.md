@@ -888,7 +888,7 @@
 | 18.1 | N-304 | 936 sq. ft. | Floor 3 | Jan 08, 2027 | 🟡 Price Changed | $4693/14mo ➔ $4741/14mo | Nov 30, 2026 21:11 PT |
 | 19.1 | N-306 | 936 sq. ft. | Floor 3 | Jan 14, 2027 | 🟡 Price Changed | $4748/14mo ➔ $4796/14mo | Nov 30, 2026 21:11 PT |
 
-## Plan 2C with Den (3 units available)
+## Plan 2C with Den (2 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
 |---|---|---|---|---|---|---|---|
@@ -933,6 +933,7 @@
 | 6.1 | C-308 | 1092 sq. ft. | Floor 3 | Jan 14, 2027 | 🟡 Price Changed | $4988/14mo ➔ $5036/14mo | Nov 30, 2026 21:11 PT |
 | 2.19 | L-308 | 1092 sq. ft. | Floor 3 | Oct 13, 2026 | 🟡 Price Changed | $5033/14mo ➔ $5031/14mo | Nov 30, 2026 21:11 PT |
 | 5.1 | P-210 | 1092 sq. ft. | Floor 2 | Jan 11, 2027 | 🟡 Price Changed | $4983/14mo ➔ $5031/14mo | Nov 30, 2026 21:11 PT |
+| 2.20 | L-308 | 1092 sq. ft. | Floor 3 | Oct 13, 2026 | 🔴 Removed | Was $5031/14mo | Dec 03, 2026 10:12 PT |
 
 ## Plan 3A (0 units available)
 
@@ -962,6 +963,10 @@
 | 4.1 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟡 Price Changed | $3281/13mo ➔ $3263/13mo | Nov 30, 2026 18:10 PT |
 
 ## Latest Updates
+
+**December 03, 2026**
+
+- L-308 (Plan 2C with Den) **`removed`** (was $5031/14mo)
 
 **December 02, 2026**
 
