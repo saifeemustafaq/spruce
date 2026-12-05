@@ -76,7 +76,7 @@
     "sqft": "572 sq. ft.",
     "floor": "Floor 1",
     "available": "Oct 29, 2026",
-    "price": "$3411/13mo",
+    "price": "$3461/13mo",
     "bedrooms": "1",
     "bathrooms": "1",
     "is_bmr": false,
@@ -199,18 +199,6 @@
     "price": "$3495/13mo",
     "bedrooms": "1",
     "bathrooms": "1",
-    "is_bmr": false,
-    "is_income_limited": false,
-    "is_deal": false
-  },
-  "N-304": {
-    "plan": "Plan 2B",
-    "sqft": "936 sq. ft.",
-    "floor": "Floor 3",
-    "available": "Jan 08, 2027",
-    "price": "$4741/14mo",
-    "bedrooms": "2",
-    "bathrooms": "2",
     "is_bmr": false,
     "is_income_limited": false,
     "is_deal": false
