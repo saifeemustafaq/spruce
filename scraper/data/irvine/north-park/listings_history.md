@@ -517,11 +517,6 @@
 | 1 | 1078247_3_263 | 664 sq. ft. | Floor 2 | Feb 02, 2027 | 🔴 Removed | Was $2650/12mo | Dec 02, 2026 14:06 PT |
 | **`1`** | **`1078247_9_33`** | 966 sq. ft. | Floor 2 | Dec 24, 2026 | 🟢 Added | **`Price: $1988/12mo`** | Dec 02, 2026 14:06 PT |
 | **`1`** | **`1078199_29_38`** | 800 sq. ft. | Floor 2 | Jan 22, 2027 | 🟢 Added | **`Price: $2650/12mo`** | Dec 03, 2026 10:12 PT |
-
-## BMR (Moderate) (3 units available)
-
-| # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
-|---|---|---|---|---|---|---|---|
 | **`1`** | **`1078199_29_64`** | 800 sq. ft. | Floor 3 | Feb 12, 2027 | 🟢 Added | **`Price: $2650/12mo`** | Dec 05, 2026 11:16 PT |
 | **`2`** | **`1078247_8_323`** | 966 sq. ft. | Floor 3 | Dec 12, 2026 | 🟢 Added | **`Price: $3200/12mo`** | Dec 05, 2026 11:16 PT |
 
