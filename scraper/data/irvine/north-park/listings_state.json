@@ -1,4 +1,19 @@
 {
+  "1078200_32_315": {
+    "plan": "BMR (VeryLow)",
+    "sqft": "723 sq. ft.",
+    "floor": "Floor 3",
+    "available": "Jan 13, 2027",
+    "price": "$1774/12mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "section": "The Pines Apartment Homes",
+    "unit_number": "1321",
+    "bmr_type": "VeryLow",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
+  },
   "1078247_9_33": {
     "plan": "BMR (VeryLow)",
     "sqft": "966 sq. ft.",
@@ -44,6 +59,21 @@
     "is_income_limited": false,
     "is_deal": true
   },
+  "1078198_7_331": {
+    "plan": "BMR (Moderate)",
+    "sqft": "664 sq. ft.",
+    "floor": "Floor 1",
+    "available": "Jan 17, 2027",
+    "price": "$2650/12mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "section": "The Laurels Apartment Homes",
+    "unit_number": "135",
+    "bmr_type": "Moderate",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
+  },
   "1078199_29_38": {
     "plan": "BMR (Moderate)",
     "sqft": "800 sq. ft.",
@@ -69,21 +99,6 @@
     "bathrooms": "1",
     "section": "The Oaks Apartment Homes",
     "unit_number": "306",
-    "bmr_type": "Moderate",
-    "is_bmr": true,
-    "is_income_limited": false,
-    "is_deal": true
-  },
-  "1078247_8_323": {
-    "plan": "BMR (Moderate)",
-    "sqft": "966 sq. ft.",
-    "floor": "Floor 3",
-    "available": "Dec 12, 2026",
-    "price": "$3200/12mo",
-    "bedrooms": "2",
-    "bathrooms": "2",
-    "section": "The Redwoods Apartment Homes",
-    "unit_number": "361",
     "bmr_type": "Moderate",
     "is_bmr": true,
     "is_income_limited": false,
