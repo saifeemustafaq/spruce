@@ -263,6 +263,18 @@
     "is_income_limited": false,
     "is_deal": false
   },
+  "O-307": {
+    "plan": "Plan 1D",
+    "sqft": "676 sq. ft.",
+    "floor": "Floor 3",
+    "available": "Jan 21, 2027",
+    "price": "$3607/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
   "A-108": {
     "plan": "Studio A",
     "sqft": "416 sq. ft.",
