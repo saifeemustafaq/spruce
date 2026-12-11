@@ -1,4 +1,19 @@
 {
+  "1078247_4_45": {
+    "plan": "BMR (VeryLow)",
+    "sqft": "664 sq. ft.",
+    "floor": "Floor 2",
+    "available": "Feb 09, 2027",
+    "price": "$1774/12mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "section": "The Redwoods Apartment Homes",
+    "unit_number": "223",
+    "bmr_type": "VeryLow",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
+  },
   "1078247_9_33": {
     "plan": "BMR (VeryLow)",
     "sqft": "966 sq. ft.",
@@ -9,6 +24,21 @@
     "bathrooms": "2",
     "section": "The Redwoods Apartment Homes",
     "unit_number": "207",
+    "bmr_type": "VeryLow",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
+  },
+  "1078247_9_127": {
+    "plan": "BMR (VeryLow)",
+    "sqft": "966 sq. ft.",
+    "floor": "Floor 1",
+    "available": "Jan 09, 2027",
+    "price": "$1988/12mo",
+    "bedrooms": "2",
+    "bathrooms": "2",
+    "section": "The Redwoods Apartment Homes",
+    "unit_number": "133",
     "bmr_type": "VeryLow",
     "is_bmr": true,
     "is_income_limited": false,
