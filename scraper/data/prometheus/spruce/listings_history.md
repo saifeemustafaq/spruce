@@ -373,7 +373,7 @@
 | 18.1 | L-314 | 572 sq. ft. | Floor 3 | Jan 19, 2027 | 🟡 Price Changed | $3486/13mo ➔ $3468/13mo | Dec 10, 2026 19:32 PT |
 | 15.11 | O-112 | 572 sq. ft. | Floor 1 | Oct 29, 2026 | 🟡 Price Changed | $3461/13mo ➔ $3443/13mo | Dec 10, 2026 19:32 PT |
 
-## Plan 1D (6 units available)
+## Plan 1D (7 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
 |---|---|---|---|---|---|---|---|
@@ -707,6 +707,7 @@
 | 31.10 | J-315 | 676 sq. ft. | Floor 3 | Nov 04, 2026 | 🟡 Price Changed | $3642/13mo ➔ $3624/13mo | Dec 10, 2026 19:32 PT |
 | 35.7 | O-113 | 676 sq. ft. | Floor 1 | Nov 24, 2026 | 🟡 Price Changed | $3567/13mo ➔ $3549/13mo | Dec 10, 2026 19:32 PT |
 | 40.1 | O-307 | 676 sq. ft. | Floor 3 | Jan 21, 2027 | 🟡 Price Changed | $3607/13mo ➔ $3589/13mo | Dec 10, 2026 19:32 PT |
+| 41 | N-309 | 676 sq. ft. | Floor 3 | Jan 22, 2027 | 🟢 Added | Price: $3609/13mo | Dec 12, 2026 18:57 PT |
 
 ## Plan 2A (1 unit available)
 
@@ -791,7 +792,7 @@
 | 10.9 | N-201 | 858 sq. ft. | Floor 2 | Nov 11, 2026 | 🔴 Removed | Was $4342/13mo | Nov 30, 2026 18:10 PT |
 | 7.9 | P-302 | 858 sq. ft. | Floor 3 | Oct 20, 2026 | 🔴 Removed | Was $4367/13mo | Dec 02, 2026 08:09 PT |
 
-## Plan 2B (2 units available)
+## Plan 2B (3 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
 |---|---|---|---|---|---|---|---|
@@ -914,6 +915,7 @@
 | 19.1 | N-306 | 936 sq. ft. | Floor 3 | Jan 14, 2027 | 🟡 Price Changed | $4748/14mo ➔ $4796/14mo | Nov 30, 2026 21:11 PT |
 | 18.2 | N-304 | 936 sq. ft. | Floor 3 | Jan 08, 2027 | 🔴 Removed | Was $4741/14mo | Dec 05, 2026 02:44 PT |
 | 14.18 | E-106 | 936 sq. ft. | Floor 1 | Sep 09, 2026 | 🔴 Removed | Was $4566/14mo | Dec 11, 2026 12:56 PT |
+| 20 | P-112 | 936 sq. ft. | Floor 1 | Dec 25, 2026 | 🟢 Added | Price: $4651/14mo | Dec 12, 2026 18:57 PT |
 
 ## Plan 2C with Den (2 units available)
 
@@ -995,6 +997,8 @@
 **December 12, 2026**
 
 - I-117 (Plan 1B) **`date changed`** from Dec 22, 2026 to Dec 11, 2026
+- N-309 (Plan 1D) **`listed`** at $3609/13mo
+- P-112 (Plan 2B) **`listed`** at $4651/14mo
 
 **December 11, 2026**
 

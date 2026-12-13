@@ -88,5 +88,20 @@
     "is_bmr": true,
     "is_income_limited": false,
     "is_deal": true
+  },
+  "1078198_15_55": {
+    "plan": "BMR (Moderate)",
+    "sqft": "991 sq. ft.",
+    "floor": "Floor 1",
+    "available": "Jan 21, 2027",
+    "price": "$3200/12mo",
+    "bedrooms": "2",
+    "bathrooms": "2",
+    "section": "The Laurels Apartment Homes",
+    "unit_number": "163",
+    "bmr_type": "Moderate",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
   }
 }
