@@ -229,6 +229,7 @@
 | 4.7 | None-4113 | 1055 sq. ft. | Floor 1 | Dec 02, 2026 | 🟡 Price Changed | $4533/14mo ➔ $4530/14mo | Dec 02, 2026 08:09 PT |
 | 4.8 | None-4113 | 1055 sq. ft. | Floor 1 | Dec 02, 2026 | 🔴 Removed | Was $4530/14mo | Dec 05, 2026 17:16 PT |
 | 6 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟢 Added | Price: $4530/14mo | Dec 10, 2026 19:32 PT |
+| 6.1 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4530/14mo ➔ $4528/14mo | Dec 17, 2026 01:54 PT |
 
 ## Plan 2C (1 unit available)
 
@@ -253,6 +254,7 @@
 | 5.1 | None-1209 | 1027 sq. ft. | Floor 2 | Jan 12, 2027 | 🟡 Price Changed | $4552/12mo ➔ $4606/14mo | Dec 08, 2026 21:50 PT |
 | 5.2 | None-1209 | 1027 sq. ft. | Floor 2 | Jan 12, 2027 | 🟡 Price Changed | $4606/14mo ➔ $4552/12mo | Dec 11, 2026 12:56 PT |
 | 5.3 | None-1209 | 1027 sq. ft. | Floor 2 | Jan 12, 2027 | 🟡 Price Changed | $4552/12mo ➔ $4606/14mo | Dec 16, 2026 04:30 PT |
+| 5.4 | None-1209 | 1027 sq. ft. | Floor 2 | Jan 12, 2027 | 🟡 Price Changed | $4606/14mo ➔ $4604/14mo | Dec 17, 2026 01:54 PT |
 
 ## Plan 3A (1 unit available)
 
@@ -314,8 +316,15 @@
 | 7.3 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 22, 2026 | 🟡 Price Changed | $5327/13mo ➔ $5390/14mo | Dec 08, 2026 21:50 PT |
 | 7.4 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 22, 2026 | 🟡 Price Changed | $5390/14mo ➔ $5327/13mo | Dec 11, 2026 12:56 PT |
 | 7.5 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 22, 2026 | 🟡 Price Changed | $5327/13mo ➔ $5390/14mo | Dec 16, 2026 04:30 PT |
+| 7.6 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 22, 2026 | 🟡 Price Changed | $5390/14mo ➔ $5388/14mo | Dec 17, 2026 01:54 PT |
 
 ## Latest Updates
+
+**December 17, 2026**
+
+- None-4113 (Plan 2B) **`price changed`** from $4530/14mo to $4528/14mo
+- None-1209 (Plan 2C) **`price changed`** from $4606/14mo to $4604/14mo
+- None-2309 (Plan 3A) **`price changed`** from $5390/14mo to $5388/14mo
 
 **December 16, 2026**
 
