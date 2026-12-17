@@ -32,6 +32,7 @@
 | 6.2 | G-104 | 546 sq. ft. | Floor 1 | Dec 31, 2026 | 🟡 Price Changed | $3463/13mo ➔ $3445/13mo | Nov 30, 2026 18:10 PT |
 | 6.3 | G-104 | 546 sq. ft. | Floor 1 | Dec 31, 2026 | 🟡 Price Changed | $3445/13mo ➔ $3495/13mo | Nov 30, 2026 21:11 PT |
 | 6.4 | G-104 | 546 sq. ft. | Floor 1 | Dec 31, 2026 | 🟡 Price Changed | $3495/13mo ➔ $3477/13mo | Dec 10, 2026 19:32 PT |
+| 6.5 | G-104 | 546 sq. ft. | Floor 1 | Dec 31, 2026 | 🟡 Price Changed | $3477/13mo ➔ $3459/13mo | Dec 17, 2026 13:15 PT |
 
 ## Plan 1B (7 units available)
 
@@ -244,6 +245,13 @@
 | 23.12 | P-116 | 570 sq. ft. | Floor 1 | Nov 11, 2026 | 🟡 Price Changed | $3576/13mo ➔ $3558/13mo | Dec 10, 2026 19:32 PT |
 | 25.4 | I-117 | 570 sq. ft. | Floor 1 | Dec 11, 2026 | 🔵 Date Changed | Dec 22, 2026 ➔ Dec 11, 2026 | Dec 12, 2026 03:09 PT |
 | 27 | J-201 | 570 sq. ft. | Floor 2 | Jan 21, 2027 | 🟢 Added | Price: $3468/13mo | Dec 15, 2026 17:15 PT |
+| 19.10 | D-102 | 570 sq. ft. | Floor 1 | Oct 09, 2026 | 🟡 Price Changed | $3553/13mo ➔ $3535/13mo | Dec 17, 2026 13:15 PT |
+| 24.11 | D-217 | 570 sq. ft. | Floor 2 | Nov 10, 2026 | 🟡 Price Changed | $3423/13mo ➔ $3405/13mo | Dec 17, 2026 13:15 PT |
+| 21.9 | I-102 | 570 sq. ft. | Floor 1 | Oct 21, 2026 | 🟡 Price Changed | $3583/13mo ➔ $3565/13mo | Dec 17, 2026 13:15 PT |
+| 25.5 | I-117 | 570 sq. ft. | Floor 1 | Dec 11, 2026 | 🟡 Price Changed | $3528/13mo ➔ $3510/13mo | Dec 17, 2026 13:15 PT |
+| 27.1 | J-201 | 570 sq. ft. | Floor 2 | Jan 21, 2027 | 🟡 Price Changed | $3468/13mo ➔ $3450/13mo | Dec 17, 2026 13:15 PT |
+| 26.1 | K-201 | 570 sq. ft. | Floor 2 | Jan 29, 2027 | 🟡 Price Changed | $3523/13mo ➔ $3505/13mo | Dec 17, 2026 13:15 PT |
+| 23.13 | P-116 | 570 sq. ft. | Floor 1 | Nov 11, 2026 | 🟡 Price Changed | $3558/13mo ➔ $3540/13mo | Dec 17, 2026 13:15 PT |
 
 ## Plan 1C (5 units available)
 
@@ -373,6 +381,11 @@
 | 17.1 | K-306 | 572 sq. ft. | Floor 3 | Jan 15, 2027 | 🟡 Price Changed | $3541/13mo ➔ $3523/13mo | Dec 10, 2026 19:32 PT |
 | 18.1 | L-314 | 572 sq. ft. | Floor 3 | Jan 19, 2027 | 🟡 Price Changed | $3486/13mo ➔ $3468/13mo | Dec 10, 2026 19:32 PT |
 | 15.11 | O-112 | 572 sq. ft. | Floor 1 | Oct 29, 2026 | 🟡 Price Changed | $3461/13mo ➔ $3443/13mo | Dec 10, 2026 19:32 PT |
+| 7.28 | A-304 | 572 sq. ft. | Floor 3 | Sep 14, 2026 | 🟡 Price Changed | $3613/13mo ➔ $3595/13mo | Dec 17, 2026 13:15 PT |
+| 14.14 | K-204 | 572 sq. ft. | Floor 2 | Nov 04, 2026 | 🟡 Price Changed | $3368/13mo ➔ $3350/13mo | Dec 17, 2026 13:15 PT |
+| 17.2 | K-306 | 572 sq. ft. | Floor 3 | Jan 15, 2027 | 🟡 Price Changed | $3523/13mo ➔ $3505/13mo | Dec 17, 2026 13:15 PT |
+| 18.2 | L-314 | 572 sq. ft. | Floor 3 | Jan 19, 2027 | 🟡 Price Changed | $3468/13mo ➔ $3450/13mo | Dec 17, 2026 13:15 PT |
+| 15.12 | O-112 | 572 sq. ft. | Floor 1 | Oct 29, 2026 | 🟡 Price Changed | $3443/13mo ➔ $3425/13mo | Dec 17, 2026 13:15 PT |
 
 ## Plan 1D (7 units available)
 
@@ -709,6 +722,13 @@
 | 35.7 | O-113 | 676 sq. ft. | Floor 1 | Nov 24, 2026 | 🟡 Price Changed | $3567/13mo ➔ $3549/13mo | Dec 10, 2026 19:32 PT |
 | 40.1 | O-307 | 676 sq. ft. | Floor 3 | Jan 21, 2027 | 🟡 Price Changed | $3607/13mo ➔ $3589/13mo | Dec 10, 2026 19:32 PT |
 | 41 | N-309 | 676 sq. ft. | Floor 3 | Jan 22, 2027 | 🟢 Added | Price: $3609/13mo | Dec 12, 2026 18:57 PT |
+| 34.8 | C-107 | 676 sq. ft. | Floor 1 | Nov 24, 2026 | 🟡 Price Changed | $3624/13mo ➔ $3606/13mo | Dec 17, 2026 13:15 PT |
+| 39.2 | J-105 | 676 sq. ft. | Floor 1 | Jan 15, 2027 | 🟡 Price Changed | $3539/13mo ➔ $3521/13mo | Dec 17, 2026 13:15 PT |
+| 33.9 | J-205 | 676 sq. ft. | Floor 2 | Nov 25, 2026 | 🟡 Price Changed | $3524/13mo ➔ $3506/13mo | Dec 17, 2026 13:15 PT |
+| 31.11 | J-315 | 676 sq. ft. | Floor 3 | Nov 04, 2026 | 🟡 Price Changed | $3624/13mo ➔ $3606/13mo | Dec 17, 2026 13:15 PT |
+| 41.1 | N-309 | 676 sq. ft. | Floor 3 | Jan 22, 2027 | 🟡 Price Changed | $3609/13mo ➔ $3591/13mo | Dec 17, 2026 13:15 PT |
+| 35.8 | O-113 | 676 sq. ft. | Floor 1 | Nov 24, 2026 | 🟡 Price Changed | $3549/13mo ➔ $3531/13mo | Dec 17, 2026 13:15 PT |
+| 40.2 | O-307 | 676 sq. ft. | Floor 3 | Jan 21, 2027 | 🟡 Price Changed | $3589/13mo ➔ $3571/13mo | Dec 17, 2026 13:15 PT |
 
 ## Plan 2A (1 unit available)
 
@@ -997,8 +1017,33 @@
 | 4 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟢 Added | Price: $3281/13mo | Nov 26, 2026 18:12 PT |
 | 4.1 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟡 Price Changed | $3281/13mo ➔ $3263/13mo | Nov 30, 2026 18:10 PT |
 | 4.2 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟡 Price Changed | $3263/13mo ➔ $3245/13mo | Dec 10, 2026 19:32 PT |
+| 4.3 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟡 Price Changed | $3245/13mo ➔ $3227/13mo | Dec 17, 2026 13:15 PT |
 
 ## Latest Updates
+
+**December 17, 2026**
+
+- G-104 (Plan 1A) **`price changed`** from $3477/13mo to $3459/13mo
+- D-102 (Plan 1B) **`price changed`** from $3553/13mo to $3535/13mo
+- D-217 (Plan 1B) **`price changed`** from $3423/13mo to $3405/13mo
+- I-102 (Plan 1B) **`price changed`** from $3583/13mo to $3565/13mo
+- I-117 (Plan 1B) **`price changed`** from $3528/13mo to $3510/13mo
+- J-201 (Plan 1B) **`price changed`** from $3468/13mo to $3450/13mo
+- K-201 (Plan 1B) **`price changed`** from $3523/13mo to $3505/13mo
+- P-116 (Plan 1B) **`price changed`** from $3558/13mo to $3540/13mo
+- A-304 (Plan 1C) **`price changed`** from $3613/13mo to $3595/13mo
+- K-204 (Plan 1C) **`price changed`** from $3368/13mo to $3350/13mo
+- K-306 (Plan 1C) **`price changed`** from $3523/13mo to $3505/13mo
+- L-314 (Plan 1C) **`price changed`** from $3468/13mo to $3450/13mo
+- O-112 (Plan 1C) **`price changed`** from $3443/13mo to $3425/13mo
+- C-107 (Plan 1D) **`price changed`** from $3624/13mo to $3606/13mo
+- J-105 (Plan 1D) **`price changed`** from $3539/13mo to $3521/13mo
+- J-205 (Plan 1D) **`price changed`** from $3524/13mo to $3506/13mo
+- J-315 (Plan 1D) **`price changed`** from $3624/13mo to $3606/13mo
+- N-309 (Plan 1D) **`price changed`** from $3609/13mo to $3591/13mo
+- O-113 (Plan 1D) **`price changed`** from $3549/13mo to $3531/13mo
+- O-307 (Plan 1D) **`price changed`** from $3589/13mo to $3571/13mo
+- A-108 (Studio A) **`price changed`** from $3245/13mo to $3227/13mo
 
 **December 16, 2026**
 
