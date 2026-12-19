@@ -386,6 +386,7 @@
 | 17.2 | K-306 | 572 sq. ft. | Floor 3 | Jan 15, 2027 | 🟡 Price Changed | $3523/13mo ➔ $3505/13mo | Dec 17, 2026 13:15 PT |
 | 18.2 | L-314 | 572 sq. ft. | Floor 3 | Jan 19, 2027 | 🟡 Price Changed | $3468/13mo ➔ $3450/13mo | Dec 17, 2026 13:15 PT |
 | 15.12 | O-112 | 572 sq. ft. | Floor 1 | Oct 29, 2026 | 🟡 Price Changed | $3443/13mo ➔ $3425/13mo | Dec 17, 2026 13:15 PT |
+| 17.3 | K-306 | 572 sq. ft. | Floor 3 | Jan 16, 2027 | 🔵 Date Changed | Jan 15, 2027 ➔ Jan 16, 2027 | Dec 18, 2026 18:43 PT |
 
 ## Plan 1D (7 units available)
 
@@ -729,6 +730,8 @@
 | 41.1 | N-309 | 676 sq. ft. | Floor 3 | Jan 22, 2027 | 🟡 Price Changed | $3609/13mo ➔ $3591/13mo | Dec 17, 2026 13:15 PT |
 | 35.8 | O-113 | 676 sq. ft. | Floor 1 | Nov 24, 2026 | 🟡 Price Changed | $3549/13mo ➔ $3531/13mo | Dec 17, 2026 13:15 PT |
 | 40.2 | O-307 | 676 sq. ft. | Floor 3 | Jan 21, 2027 | 🟡 Price Changed | $3589/13mo ➔ $3571/13mo | Dec 17, 2026 13:15 PT |
+| 39.3 | J-105 | 676 sq. ft. | Floor 1 | Jan 17, 2027 | 🔵 Date Changed | Jan 15, 2027 ➔ Jan 17, 2027 | Dec 18, 2026 18:43 PT |
+| 41.2 | N-309 | 676 sq. ft. | Floor 3 | Jan 23, 2027 | 🔵 Date Changed | Jan 22, 2027 ➔ Jan 23, 2027 | Dec 18, 2026 18:43 PT |
 
 ## Plan 2A (1 unit available)
 
@@ -943,6 +946,9 @@
 | 19.2 | N-306 | 936 sq. ft. | Floor 3 | Jan 14, 2027 | 🔴 Removed | Was $4796/14mo | Dec 14, 2026 21:12 PT |
 | 22 | N-306 | 936 sq. ft. | Floor 3 | Jan 14, 2027 | 🟢 Added | Price: $4796/14mo | Dec 16, 2026 13:45 PT |
 | 23 | L-206 | 936 sq. ft. | Floor 2 | Feb 04, 2027 | 🟢 Added | Price: $4491/14mo | Dec 17, 2026 16:45 PT |
+| 23.1 | L-206 | 936 sq. ft. | Floor 2 | Feb 07, 2027 | 🔵 Date Changed | Feb 04, 2027 ➔ Feb 07, 2027 | Dec 18, 2026 18:43 PT |
+| 22.1 | N-306 | 936 sq. ft. | Floor 3 | Jan 16, 2027 | 🔵 Date Changed | Jan 14, 2027 ➔ Jan 16, 2027 | Dec 18, 2026 18:43 PT |
+| 20.1 | P-112 | 936 sq. ft. | Floor 1 | Dec 29, 2026 | 🔵 Date Changed | Dec 25, 2026 ➔ Dec 29, 2026 | Dec 18, 2026 18:43 PT |
 
 ## Plan 2C with Den (2 units available)
 
@@ -1021,6 +1027,15 @@
 | 4.3 | A-108 | 416 sq. ft. | Floor 1 | Jan 22, 2027 | 🟡 Price Changed | $3245/13mo ➔ $3227/13mo | Dec 17, 2026 13:15 PT |
 
 ## Latest Updates
+
+**December 18, 2026**
+
+- K-306 (Plan 1C) **`date changed`** from Jan 15, 2027 to Jan 16, 2027
+- J-105 (Plan 1D) **`date changed`** from Jan 15, 2027 to Jan 17, 2027
+- N-309 (Plan 1D) **`date changed`** from Jan 22, 2027 to Jan 23, 2027
+- L-206 (Plan 2B) **`date changed`** from Feb 04, 2027 to Feb 07, 2027
+- N-306 (Plan 2B) **`date changed`** from Jan 14, 2027 to Jan 16, 2027
+- P-112 (Plan 2B) **`date changed`** from Dec 25, 2026 to Dec 29, 2026
 
 **December 17, 2026**
 
