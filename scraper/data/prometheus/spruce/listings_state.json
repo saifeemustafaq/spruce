@@ -323,6 +323,18 @@
     "is_income_limited": false,
     "is_deal": false
   },
+  "M-214": {
+    "plan": "Plan 1C",
+    "sqft": "572 sq. ft.",
+    "floor": "Floor 2",
+    "available": "Feb 05, 2027",
+    "price": "$3365/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
   "L-206": {
     "plan": "Plan 2B",
     "sqft": "936 sq. ft.",
