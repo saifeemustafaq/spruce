@@ -543,6 +543,18 @@
 | 1 | 1078199_28_213 | 711 sq. ft. | Floor 2 | Mar 10, 2027 | 🔴 Removed | Was $2650/12mo | Dec 20, 2026 10:25 PT |
 | **`2.3`** | **`1078198_8_327`** | 664 sq. ft. | Floor 1 | Dec 20, 2026 | 🔵 Date Changed | **`Dec 19, 2026 ➔ Dec 20, 2026`** | Dec 20, 2026 10:25 PT |
 
+## BMR (Moderate) (1 unit available)
+
+| # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
+|---|---|---|---|---|---|---|---|
+| **`1`** | **`1078198_7_423`** | 664 sq. ft. | Floor 3 | Feb 11, 2027 | 🟢 Added | **`Price: $2650/12mo`** | Dec 21, 2026 11:00 PT |
+
+## BMR (VeryLow) (6 units available)
+
+| # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
+|---|---|---|---|---|---|---|---|
+| **`2.3`** | **`1078198_8_327`** | 664 sq. ft. | Floor 1 | Dec 21, 2026 | 🔵 Date Changed | **`Dec 20, 2026 ➔ Dec 21, 2026`** | Dec 21, 2026 11:00 PT |
+
 ## Studio BMR (0 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
@@ -590,6 +602,11 @@
 | 1 | 1078199_55_171 | 533 sq. ft. | Floor 1 | Aug 19, 2026 | 🔴 Removed | Was $1530/12mo | Aug 20, 2026 07:55 PT |
 
 ## Latest Updates
+
+**December 21, 2026**
+
+- 1078198_7_423 (BMR (Moderate)) **`listed`** at $2650/12mo
+- 1078198_8_327 (BMR (VeryLow)) **`date changed`** from Dec 20, 2026 to Dec 21, 2026
 
 **December 20, 2026**
 
