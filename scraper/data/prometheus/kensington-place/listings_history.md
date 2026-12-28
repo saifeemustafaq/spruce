@@ -69,6 +69,8 @@
 | 17.1 | None-4104 | 687 sq. ft. | Floor 1 | Jan 16, 2027 | 🟡 Price Changed | $3416/14mo ➔ $3689/14mo | Dec 02, 2026 08:09 PT |
 | 17.2 | None-4104 | 687 sq. ft. | Floor 1 | Jan 23, 2027 | 🔵 Date Changed | Jan 16, 2027 ➔ Jan 23, 2027 | Dec 03, 2026 13:51 PT |
 | 19 | None-4107 | 687 sq. ft. | Floor 1 | Jan 16, 2027 | 🟢 Added | Price: $3558/14mo | Dec 13, 2026 23:57 PT |
+| 18.2 | None-2104 | 687 sq. ft. | Floor 1 | Jan 10, 2027 | 🔴 Removed | Was $3724/12mo | Dec 28, 2026 15:01 PT |
+| 20 | None-4114 | 687 sq. ft. | Floor 1 | Jan 24, 2027 | 🟢 Added | Price: $3558/14mo | Dec 28, 2026 15:01 PT |
 
 ## Plan 1B (1 unit available)
 
@@ -323,6 +325,11 @@
 | 7.7 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 19, 2026 | 🔵 Date Changed | Dec 22, 2026 ➔ Dec 19, 2026 | Dec 22, 2026 13:59 PT |
 
 ## Latest Updates
+
+**December 28, 2026**
+
+- None-2104 (Plan 1A) **`removed`** (was $3724/12mo)
+- None-4114 (Plan 1A) **`listed`** at $3558/14mo
 
 **December 23, 2026**
 
