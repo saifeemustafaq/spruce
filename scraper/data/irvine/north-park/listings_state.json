@@ -1,14 +1,14 @@
 {
-  "1078198_8_327": {
+  "1078200_31_184": {
     "plan": "BMR (VeryLow)",
-    "sqft": "664 sq. ft.",
-    "floor": "Floor 1",
-    "available": "Dec 27, 2026",
+    "sqft": "741 sq. ft.",
+    "floor": "Floor 3",
+    "available": "Feb 01, 2027",
     "price": "$1774/12mo",
     "bedrooms": "1",
     "bathrooms": "1",
-    "section": "The Laurels Apartment Homes",
-    "unit_number": "131",
+    "section": "The Pines Apartment Homes",
+    "unit_number": "3307",
     "bmr_type": "VeryLow",
     "is_bmr": true,
     "is_income_limited": false,
@@ -70,6 +70,21 @@
     "section": "The Cypress Apartment Homes",
     "unit_number": "1210",
     "bmr_type": "VeryLow",
+    "is_bmr": true,
+    "is_income_limited": false,
+    "is_deal": true
+  },
+  "1078198_7_423": {
+    "plan": "BMR (Moderate)",
+    "sqft": "664 sq. ft.",
+    "floor": "Floor 3",
+    "available": "Feb 11, 2027",
+    "price": "$2650/12mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "section": "The Laurels Apartment Homes",
+    "unit_number": "305",
+    "bmr_type": "Moderate",
     "is_bmr": true,
     "is_income_limited": false,
     "is_deal": true
