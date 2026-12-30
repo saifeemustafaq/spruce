@@ -2,7 +2,8 @@ import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
-from .config import GMAIL_USER, GMAIL_APP_PASSWORD
+from .config import GMAIL_USER, GMAIL_APP_PASSWORD, DEAL_ALERT_2BR_EXTRA
+from .sources.base import resolve_bedrooms
 
 _REPO = "https://github.com/saifeemustafaq/spruce"
 
@@ -24,19 +25,35 @@ def _deal_labels(data: dict) -> str:
     return " + ".join(labels) if labels else "Deal"
 
 
-def send_email(subject, body):
+def _is_2br_plus(data: dict) -> bool:
+    """True for 2B / 2B-with-Den / 3B (any unit with bedrooms >= 2)."""
+    beds = resolve_bedrooms(data.get("bedrooms"), data.get("plan", ""))
+    return beds is not None and beds >= 2
+
+
+def send_email(subject, body, to=None):
+    """Send an email. ``to`` may be a string or list; defaults to GMAIL_USER."""
     if not GMAIL_APP_PASSWORD:
         print("ERROR: GMAIL_APP_PASSWORD secret is not set.")
         return
+    if to is None:
+        recipients = [GMAIL_USER]
+    elif isinstance(to, str):
+        recipients = [to]
+    else:
+        recipients = [r for r in to if r]
+    if not recipients:
+        print("ERROR: no email recipients.")
+        return
     msg = MIMEMultipart()
     msg["From"] = GMAIL_USER
-    msg["To"] = GMAIL_USER
+    msg["To"] = ", ".join(recipients)
     msg["Subject"] = subject
     msg.attach(MIMEText(body, "plain"))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
         server.login(GMAIL_USER, GMAIL_APP_PASSWORD)
-        server.send_message(msg)
-    print(f"  Email sent: {subject}")
+        server.send_message(msg, to_addrs=recipients)
+    print(f"  Email sent → {', '.join(recipients)}: {subject}")
 
 
 def send_api_error_alert(error: Exception, property_name: str, page_url: str) -> None:
@@ -103,9 +120,7 @@ def send_history_update_alert(changes: list, property_name: str, page_url: str, 
     )
 
 
-def send_bmr_alert(deals, property_name: str, page_url: str):
-    """Alert for deal units. ``deals`` is a list of ``(unit_id, normalized_data)``
-    tuples where each unit already carries is_bmr / is_income_limited / is_deal."""
+def _deal_alert_body(deals, property_name: str, page_url: str, scope_note: str) -> str:
     count = len(deals)
     unit_word = "unit" if count == 1 else "units"
     plan_lines = "\n\n".join(
@@ -115,24 +130,59 @@ def send_bmr_alert(deals, property_name: str, page_url: str):
         for unit_id, data in deals
     )
     bar = "=" * 60
+    return (
+        f"{bar}\n"
+        "🚨🚨🚨  BMR / DEAL UNIT AVAILABLE — APPLY IMMEDIATELY  🚨🚨🚨\n"
+        f"{bar}\n\n"
+        f"{count} BMR, Income Limit, or price-deal {unit_word} "
+        f"({scope_note}) just appeared at {property_name}.\n"
+        "These go FAST. Stop what you are doing and apply NOW.\n\n"
+        "--- UNIT DETAILS ---\n\n"
+        f"{plan_lines}\n\n"
+        "--- APPLY HERE ---\n"
+        f"{page_url}\n\n"
+        f"{bar}\n"
+        f"This is an automated alert from your {property_name} tracker.\n"
+        f"{bar}\n"
+    )
+
+
+def send_bmr_alert(deals, property_name: str, page_url: str):
+    """Alert for deal units. ``deals`` is a list of ``(unit_id, normalized_data)``
+    tuples where each unit already carries is_bmr / is_income_limited / is_deal.
+
+    Primary inbox (GMAIL_USER) gets every deal. Extra 2BR+ recipients
+    (DEAL_ALERT_2BR_EXTRA) get a separate email only when at least one deal is
+    2BR / 2B-with-Den / 3BR (bedrooms >= 2), and that email lists only those
+    2BR+ units.
+    """
+    count = len(deals)
+    unit_word = "unit" if count == 1 else "units"
     send_email(
         subject=f"🚨 ACT NOW — {count} BMR or Deal {unit_word} AVAILABLE at {property_name}!",
-        body=(
-            f"{bar}\n"
-            "🚨🚨🚨  BMR / DEAL UNIT AVAILABLE — APPLY IMMEDIATELY  🚨🚨🚨\n"
-            f"{bar}\n\n"
-            f"{count} BMR, Income Limit, or price-deal {unit_word} "
-            "(studio/1BR under $3k · 2BR+ incl. 2B-with-Den & 3BR under $4k) "
-            f"just appeared at {property_name}.\n"
-            "These go FAST. Stop what you are doing and apply NOW.\n\n"
-            "--- UNIT DETAILS ---\n\n"
-            f"{plan_lines}\n\n"
-            "--- APPLY HERE ---\n"
-            f"{page_url}\n\n"
-            f"{bar}\n"
-            f"This is an automated alert from your {property_name} tracker.\n"
-            f"{bar}\n"
+        body=_deal_alert_body(
+            deals,
+            property_name,
+            page_url,
+            "studio/1BR under $3k · 2BR+ incl. 2B-with-Den & 3BR under $4k",
         ),
+    )
+
+    deals_2br = [(uid, d) for uid, d in deals if _is_2br_plus(d)]
+    if not deals_2br or not DEAL_ALERT_2BR_EXTRA:
+        return
+
+    n = len(deals_2br)
+    word = "unit" if n == 1 else "units"
+    send_email(
+        subject=f"🚨 ACT NOW — {n} 2BR+ BMR or Deal {word} AVAILABLE at {property_name}!",
+        body=_deal_alert_body(
+            deals_2br,
+            property_name,
+            page_url,
+            "2BR+ only — Plan 2B / 2B-with-Den / 3B under $4k (or named BMR)",
+        ),
+        to=DEAL_ALERT_2BR_EXTRA,
     )
 
 

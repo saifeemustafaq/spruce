@@ -72,6 +72,13 @@ def snapshot_path(group_key: str, key: str) -> str:
 
 GMAIL_USER = "saifeemustafaq@gmail.com"
 
+# Extra inboxes that only receive deal alerts for 2BR+ units (Plan 2B,
+# 2B-with-Den, 3B, etc. — anything with bedrooms >= 2 under the 2BR+ deal
+# threshold). Primary GMAIL_USER still gets every deal alert.
+DEAL_ALERT_2BR_EXTRA = [
+    "malekamusani@gmail.com",
+]
+
 # NOTE: TRACKING_MODE is deprecated and no longer changes behavior. The scraper
 # now always sends the BMR/deal alert and the added/removed/price/date "history"
 # alert (both still subject to the per-property email toggle in
