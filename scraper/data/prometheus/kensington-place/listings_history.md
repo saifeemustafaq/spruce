@@ -1,6 +1,6 @@
 # Apartment Listings History
 
-## Plan 1A (4 units available)
+## Plan 1A (3 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
 |---|---|---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | 17.3 | None-4104 | 687 sq. ft. | Floor 1 | Jan 23, 2027 | 🟡 Price Changed | $3689/14mo ➔ $3729/14mo | Dec 29, 2026 16:41 PT |
 | 19.1 | None-4107 | 687 sq. ft. | Floor 1 | Jan 16, 2027 | 🟡 Price Changed | $3558/14mo ➔ $3598/14mo | Dec 29, 2026 16:41 PT |
 | 20.1 | None-4114 | 687 sq. ft. | Floor 1 | Jan 24, 2027 | 🟡 Price Changed | $3558/14mo ➔ $3598/14mo | Dec 29, 2026 16:41 PT |
+| 20.2 | None-4114 | 687 sq. ft. | Floor 1 | Jan 24, 2027 | 🔴 Removed | Was $3598/14mo | Dec 30, 2026 14:07 PT |
 
 ## Plan 1B (1 unit available)
 
@@ -334,6 +335,10 @@
 | 7.8 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 19, 2026 | 🟡 Price Changed | $5388/14mo ➔ $5429/14mo | Dec 29, 2026 16:41 PT |
 
 ## Latest Updates
+
+**December 30, 2026**
+
+- None-4114 (Plan 1A) **`removed`** (was $3598/14mo)
 
 **December 29, 2026**
 
