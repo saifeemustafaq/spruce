@@ -299,18 +299,6 @@
     "is_income_limited": false,
     "is_deal": false
   },
-  "A-216": {
-    "plan": "Plan 1B",
-    "sqft": "570 sq. ft.",
-    "floor": "Floor 2",
-    "available": "Feb 10, 2027",
-    "price": "$3436/13mo",
-    "bedrooms": "1",
-    "bathrooms": "1",
-    "is_bmr": false,
-    "is_income_limited": false,
-    "is_deal": false
-  },
   "E-105": {
     "plan": "Plan 1D",
     "sqft": "676 sq. ft.",
@@ -341,6 +329,18 @@
     "floor": "Floor 1",
     "available": "Feb 15, 2027",
     "price": "$3411/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
+  "A-216": {
+    "plan": "Plan 1B",
+    "sqft": "570 sq. ft.",
+    "floor": "Floor 2",
+    "available": "Feb 16, 2027",
+    "price": "$3436/13mo",
     "bedrooms": "1",
     "bathrooms": "1",
     "is_bmr": false,
