@@ -299,6 +299,30 @@
     "is_income_limited": false,
     "is_deal": false
   },
+  "A-216": {
+    "plan": "Plan 1B",
+    "sqft": "570 sq. ft.",
+    "floor": "Floor 2",
+    "available": "Feb 10, 2027",
+    "price": "$3436/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
+  "E-105": {
+    "plan": "Plan 1D",
+    "sqft": "676 sq. ft.",
+    "floor": "Floor 1",
+    "available": "Feb 11, 2027",
+    "price": "$3382/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
   "N-306": {
     "plan": "Plan 2B",
     "sqft": "936 sq. ft.",
@@ -307,6 +331,18 @@
     "price": "$4796/13mo",
     "bedrooms": "2",
     "bathrooms": "2",
+    "is_bmr": false,
+    "is_income_limited": false,
+    "is_deal": false
+  },
+  "H-104": {
+    "plan": "Plan 1C",
+    "sqft": "572 sq. ft.",
+    "floor": "Floor 1",
+    "available": "Feb 15, 2027",
+    "price": "$3411/13mo",
+    "bedrooms": "1",
+    "bathrooms": "1",
     "is_bmr": false,
     "is_income_limited": false,
     "is_deal": false
