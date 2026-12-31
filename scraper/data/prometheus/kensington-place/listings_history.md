@@ -240,6 +240,7 @@
 | 6 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟢 Added | Price: $4530/14mo | Dec 10, 2026 19:32 PT |
 | 6.1 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4530/14mo ➔ $4528/14mo | Dec 17, 2026 01:54 PT |
 | 6.2 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4528/14mo ➔ $4568/14mo | Dec 29, 2026 16:41 PT |
+| 6.3 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4568/14mo ➔ $4553/14mo | Dec 30, 2026 23:27 PT |
 
 ## Plan 2C (2 units available)
 
@@ -339,6 +340,7 @@
 **December 30, 2026**
 
 - None-4114 (Plan 1A) **`removed`** (was $3598/14mo)
+- None-4113 (Plan 2B) **`price changed`** from $4568/14mo to $4553/14mo
 
 **December 29, 2026**
 
