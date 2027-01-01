@@ -190,7 +190,7 @@
 | 7.20 | None-3311 | 1087 sq. ft. | Floor 3 | Sep 04, 2026 | 🔴 Removed | Was $4569/14mo | Dec 11, 2026 12:56 PT |
 | 11.5 | None-1301 | 1087 sq. ft. | Floor 3 | Jan 14, 2027 | 🔴 Removed | Was $4627/12mo | Dec 14, 2026 00:18 PT |
 
-## Plan 2B (1 unit available)
+## Plan 2B (0 units available)
 
 | # | Unit | Sq.Ft. | Floor | Available | Event | Details | Date |
 |---|---|---|---|---|---|---|---|
@@ -241,6 +241,7 @@
 | 6.1 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4530/14mo ➔ $4528/14mo | Dec 17, 2026 01:54 PT |
 | 6.2 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4528/14mo ➔ $4568/14mo | Dec 29, 2026 16:41 PT |
 | 6.3 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🟡 Price Changed | $4568/14mo ➔ $4553/14mo | Dec 30, 2026 23:27 PT |
+| 6.4 | None-4113 | 1055 sq. ft. | Floor 1 | Nov 30, 2026 | 🔴 Removed | Was $4553/14mo | Dec 31, 2026 16:40 PT |
 
 ## Plan 2C (2 units available)
 
@@ -336,6 +337,10 @@
 | 7.8 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 19, 2026 | 🟡 Price Changed | $5388/14mo ➔ $5429/14mo | Dec 29, 2026 16:41 PT |
 
 ## Latest Updates
+
+**December 31, 2026**
+
+- None-4113 (Plan 2B) **`removed`** (was $4553/14mo)
 
 **December 30, 2026**
 
