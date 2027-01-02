@@ -94,6 +94,7 @@
 | 2.1 | None-2105 | 750 sq. ft. | Floor 1 | Dec 23, 2026 | 🟡 Price Changed | $3869/14mo ➔ $3866/14mo | Dec 02, 2026 08:09 PT |
 | 2.2 | None-2105 | 750 sq. ft. | Floor 1 | Dec 21, 2026 | 🔵 Date Changed | Dec 23, 2026 ➔ Dec 21, 2026 | Dec 22, 2026 13:59 PT |
 | 2.3 | None-2105 | 750 sq. ft. | Floor 1 | Dec 21, 2026 | 🟡 Price Changed | $3866/14mo ➔ $3907/14mo | Dec 29, 2026 16:41 PT |
+| 2.4 | None-2105 | 750 sq. ft. | Floor 1 | Dec 21, 2026 | 🟡 Price Changed | $3907/14mo ➔ $3897/14mo | Jan 01, 2027 22:24 PT |
 
 ## Plan 2A (0 units available)
 
@@ -337,6 +338,10 @@
 | 7.8 | None-2309 | 1386 sq. ft. | Floor 3 | Dec 19, 2026 | 🟡 Price Changed | $5388/14mo ➔ $5429/14mo | Dec 29, 2026 16:41 PT |
 
 ## Latest Updates
+
+**January 01, 2027**
+
+- None-2105 (Plan 1B) **`price changed`** from $3907/14mo to $3897/14mo
 
 **December 31, 2026**
 
